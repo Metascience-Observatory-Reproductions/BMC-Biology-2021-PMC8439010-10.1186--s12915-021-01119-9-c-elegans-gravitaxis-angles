@@ -1,0 +1,5 @@
+# third-party documents kept for local reference only, not for redistribution
+sources/
+
+__pycache__/
+octave-workspace
