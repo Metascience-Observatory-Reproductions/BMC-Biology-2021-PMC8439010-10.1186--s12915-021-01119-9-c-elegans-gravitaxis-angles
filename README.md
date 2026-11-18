@@ -13,6 +13,10 @@
 Wei-Long Chen, Hungtang Ko, Han-Sheng Chuang, David M. Raizen, Haim H. Bau, "Caenorhabditis elegans exhibits positive gravitaxis", *BMC Biology* 19, article 186 (2021).
 DOI: [10.1186/s12915-021-01119-9](https://doi.org/10.1186/s12915-021-01119-9) · Europe PMC: [PMC8439010](https://europepmc.org/article/PMC/PMC8439010)
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 Additional file 2 (`12915_2021_1119_MOESM2_ESM.xlsx`) has one sheet per figure. Each block of columns is headed *Depth Beneath the Surface* (or *mins*), *Theta*, *Date*, *Location*, with a strain or treatment title above it. Methods, "Raw data": "The raw data from our experiments is provided in an accompanying excel file (Additional File 2: Raw Data). The excel sheets include the animal strain, place and date of the experiment, and the orientation angle as a function of the position of the animal's centroid beneath the liquid surface." Data availability: "All data generated or analyzed during this study are included in this published article and its supplementary information files."
@@ -185,7 +189,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Funding). "WLC was funded by the Ministry of Science and Technology of Taiwan (grant 108-2628-E-006-002-MY3), the Ministry of Education of Taiwan, Global Networking Talent 3.0 Plan (GNT3.0), and the Medical Device Innovation Center, National Cheng Kung University. The funders did not participate in the design of the study or the collection, analysis, and interpretation of data and in writing the manuscript."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
